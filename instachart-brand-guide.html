@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InstaChart Brand Guide</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #ffffff;
+            color: #1a2b4a;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 40px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 80px;
+            padding-bottom: 40px;
+            border-bottom: 3px solid #6BA4FF;
+        }
+
+        .brand-logo {
+            font-size: 64px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 16px;
+        }
+
+        .brand-logo .blue {
+            color: #6BA4FF;
+        }
+
+        .tagline {
+            font-size: 18px;
+            color: #5a6b87;
+            margin-bottom: 24px;
+        }
+
+        .version {
+            font-size: 14px;
+            color: #8895ab;
+        }
+
+        section {
+            margin-bottom: 80px;
+        }
+
+        h2 {
+            font-size: 36px;
+            font-weight: 700;
+            color: #1a2b4a;
+            margin-bottom: 32px;
+            letter-spacing: -0.02em;
+        }
+
+        h3 {
+            font-size: 24px;
+            font-weight: 600;
+            color: #1a2b4a;
+            margin-bottom: 20px;
+            margin-top: 40px;
+        }
+
+        p {
+            font-size: 16px;
+            color: #5a6b87;
+            margin-bottom: 16px;
+            line-height: 1.7;
+        }
+
+        /* Logo Section */
+        .logo-display {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .logo-card {
+            background: #f8f9fb;
+            border-radius: 16px;
+            padding: 40px;
+            text-align: center;
+            border: 2px solid #e8ecf1;
+        }
+
+        .logo-card.dark {
+            background: #1a2b4a;
+        }
+
+        .logo-text {
+            font-size: 48px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+
+        .logo-text .blue {
+            color: #6BA4FF;
+        }
+
+        .logo-text.light {
+            color: white;
+        }
+
+        .logo-description {
+            font-size: 14px;
+            color: #8895ab;
+            margin-top: 20px;
+        }
+
+        .logo-card.dark .logo-description {
+            color: #b0b8c8;
+        }
+
+        /* Partner Branding */
+        .partner-example {
+            background: white;
+            border: 2px solid #e8ecf1;
+            border-radius: 16px;
+            padding: 40px;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .partner-branding-display {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        .morgan-logo {
+            background: #1E283D;
+            color: #FFD700;
+            padding: 8px 20px;
+            border-radius: 4px;
+            font-weight: 700;
+            font-size: 14px;
+            letter-spacing: 0.5px;
+        }
+
+        .plus-sign {
+            font-size: 20px;
+            color: #8895ab;
+            font-weight: 600;
+        }
+
+        .instachart-small {
+            font-size: 22px;
+            font-weight: 700;
+            color: #1a2b4a;
+        }
+
+        .instachart-small .blue {
+            color: #6BA4FF;
+        }
+
+        /* Color Palette */
+        .color-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 24px;
+            margin-top: 32px;
+        }
+
+        .color-card {
+            border-radius: 12px;
+            overflow: hidden;
+            border: 2px solid #e8ecf1;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .color-swatch {
+            height: 140px;
+            width: 100%;
+        }
+
+        .color-info {
+            padding: 16px;
+            background: white;
+        }
+
+        .color-name {
+            font-size: 16px;
+            font-weight: 600;
+            color: #1a2b4a;
+            margin-bottom: 8px;
+        }
+
+        .color-values {
+            font-size: 13px;
+            color: #5a6b87;
+            font-family: 'Courier New', monospace;
+        }
+
+        .color-usage {
+            font-size: 12px;
+            color: #8895ab;
+            margin-top: 8px;
+            font-style: italic;
+        }
+
+        /* Typography */
+        .type-specimen {
+            background: #f8f9fb;
+            border-radius: 16px;
+            padding: 40px;
+            margin-top: 32px;
+            border: 2px solid #e8ecf1;
+        }
+
+        .type-example {
+            margin-bottom: 40px;
+        }
+
+        .type-label {
+            font-size: 12px;
+            color: #8895ab;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+
+        .type-display {
+            color: #1a2b4a;
+        }
+
+        /* Icon Section */
+        .icon-display {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 32px;
+            margin-top: 40px;
+        }
+
+        .icon-card {
+            background: white;
+            border: 2px solid #e8ecf1;
+            border-radius: 16px;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .icon-card svg {
+            width: 100px;
+            height: 60px;
+            margin-bottom: 20px;
+        }
+
+        .icon-name {
+            font-size: 16px;
+            font-weight: 600;
+            color: #1a2b4a;
+            margin-bottom: 8px;
+        }
+
+        .icon-desc {
+            font-size: 13px;
+            color: #8895ab;
+        }
+
+        /* Component Examples */
+        .component-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 32px;
+            margin-top: 40px;
+        }
+
+        .component-example {
+            background: white;
+            border: 2px solid #e8ecf1;
+            border-radius: 16px;
+            padding: 32px;
+        }
+
+        .component-name {
+            font-size: 14px;
+            font-weight: 600;
+            color: #1a2b4a;
+            margin-bottom: 20px;
+        }
+
+        /* Button Examples */
+        .btn-primary {
+            background: linear-gradient(135deg, #6BA4FF 0%, #5a94ee 100%);
+            color: white;
+            border: none;
+            padding: 16px 32px;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 4px 16px rgba(107, 164, 255, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 24px rgba(107, 164, 255, 0.4);
+        }
+
+        .btn-secondary {
+            background: #d1d8e2;
+            color: #8895ab;
+            border: none;
+            padding: 16px 32px;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: not-allowed;
+        }
+
+        /* Progress Bar Example */
+        .progress-example {
+            margin-top: 20px;
+        }
+
+        .progress-bar {
+            display: flex;
+            gap: 8px;
+            width: 100%;
+            margin-bottom: 12px;
+        }
+
+        .progress-block {
+            flex: 1;
+            height: 6px;
+            background: #e8ecf1;
+            border-radius: 3px;
+        }
+
+        .progress-block.filled {
+            background: linear-gradient(90deg, #6BA4FF 0%, #5a94ee 100%);
+        }
+
+        .progress-steps {
+            display: flex;
+            justify-content: space-between;
+            padding: 0 4px;
+        }
+
+        .step {
+            font-size: 10px;
+            color: #8895ab;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .step.active {
+            color: #6BA4FF;
+            font-weight: 600;
+        }
+
+        /* Card Example */
+        .card-example {
+            background: #f8f9fb;
+            border: 2px solid #6BA4FF;
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        .card-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #1a2b4a;
+            margin-bottom: 8px;
+        }
+
+        .card-text {
+            font-size: 14px;
+            color: #5a6b87;
+        }
+
+        /* Spacing System */
+        .spacing-grid {
+            display: grid;
+            gap: 16px;
+            margin-top: 32px;
+        }
+
+        .spacing-item {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .spacing-box {
+            background: #6BA4FF;
+            border-radius: 4px;
+        }
+
+        .spacing-label {
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            color: #5a6b87;
+            min-width: 80px;
+        }
+
+        .spacing-desc {
+            font-size: 14px;
+            color: #8895ab;
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+            section {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="brand-logo">INSTA<span class="blue">CHART</span></div>
+            <p class="tagline">Secure Medical Record Sharing</p>
+            <p class="version">Brand Guidelines v1.0 | February 2026</p>
+        </header>
+
+        <!-- Logo Section -->
+        <section id="logo">
+            <h2>Logo & Brand Identity</h2>
+            <p>The InstaChart logo represents speed, security, and healthcare innovation. The two-tone wordmark emphasizes "CHART" as our core healthcare focus.</p>
+            
+            <div class="logo-display">
+                <div class="logo-card">
+                    <div class="logo-text">INSTA<span class="blue">CHART</span></div>
+                    <p class="logo-description">Primary Logo (Light Background)</p>
+                </div>
+                
+                <div class="logo-card dark">
+                    <div class="logo-text light">INSTA<span class="blue">CHART</span></div>
+                    <p class="logo-description">Primary Logo (Dark Background)</p>
+                </div>
+            </div>
+
+            <h3>Logo Usage Rules</h3>
+            <p>• Maintain the two-color treatment: "INSTA" in primary dark, "CHART" in InstaChart Blue<br>
+            • Minimum clear space: Equal to the height of the letter "T" on all sides<br>
+            • Minimum size: 100px width for digital, 0.5 inches for print<br>
+            • Do not add effects, rotate, or alter letter spacing</p>
+
+            <h3>Partner Co-Branding</h3>
+            <p>When co-branding with partners like Morgan & Morgan:</p>
+            
+            <div class="partner-example">
+                <div class="partner-branding-display">
+                    <div class="morgan-logo">MORGAN & MORGAN</div>
+                    <span class="plus-sign">+</span>
+                    <div class="instachart-small">INSTA<span class="blue">CHART</span></div>
+                </div>
+                <p style="font-size: 14px; color: #8895ab;">Partner logo + "+" separator + InstaChart text</p>
+            </div>
+        </section>
+
+        <!-- Color Palette -->
+        <section id="colors">
+            <h2>Color Palette</h2>
+            <p>Our color system prioritizes trust, professionalism, and clarity while maintaining a modern, approachable feel.</p>
+            
+            <div class="color-grid">
+                <div class="color-card">
+                    <div class="color-swatch" style="background: linear-gradient(135deg, #6BA4FF 0%, #5a94ee 100%);"></div>
+                    <div class="color-info">
+                        <div class="color-name">InstaChart Blue</div>
+                        <div class="color-values">
+                            #6BA4FF<br>
+                            RGB(107, 164, 255)<br>
+                            Primary Gradient: #6BA4FF → #5a94ee
+                        </div>
+                        <div class="color-usage">Primary brand color, buttons, links, accents</div>
+                    </div>
+                </div>
+
+                <div class="color-card">
+                    <div class="color-swatch" style="background: #1a2b4a;"></div>
+                    <div class="color-info">
+                        <div class="color-name">Primary Dark</div>
+                        <div class="color-values">
+                            #1a2b4a<br>
+                            RGB(26, 43, 74)
+                        </div>
+                        <div class="color-usage">Headings, primary text, dark UI elements</div>
+                    </div>
+                </div>
+
+                <div class="color-card">
+                    <div class="color-swatch" style="background: #5a6b87;"></div>
+                    <div class="color-info">
+                        <div class="color-name">Text Gray</div>
+                        <div class="color-values">
+                            #5a6b87<br>
+                            RGB(90, 107, 135)
+                        </div>
+                        <div class="color-usage">Body text, descriptions</div>
+                    </div>
+                </div>
+
+                <div class="color-card">
+                    <div class="color-swatch" style="background: #8895ab;"></div>
+                    <div class="color-info">
+                        <div class="color-name">Secondary Gray</div>
+                        <div class="color-values">
+                            #8895ab<br>
+                            RGB(136, 149, 171)
+                        </div>
+                        <div class="color-usage">Secondary text, labels, metadata</div>
+                    </div>
+                </div>
+
+                <div class="color-card">
+                    <div class="color-swatch" style="background: #e8ecf1;"></div>
+                    <div class="color-info">
+                        <div class="color-name">Border Gray</div>
+                        <div class="color-values">
+                            #e8ecf1<br>
+                            RGB(232, 236, 241)
+                        </div>
+                        <div class="color-usage">Borders, dividers, inactive states</div>
+                    </div>
+                </div>
+
+                <div class="color-card">
+                    <div class="color-swatch" style="background: #f8f9fb;"></div>
+                    <div class="color-info">
+                        <div class="color-name">Background Gray</div>
+                        <div class="color-values">
+                            #f8f9fb<br>
+                            RGB(248, 249, 251)
+                        </div>
+                        <div class="color-usage">Card backgrounds, info boxes</div>
+                    </div>
+                </div>
+
+                <div class="color-card">
+                    <div class="color-swatch" style="background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf1 100%);"></div>
+                    <div class="color-info">
+                        <div class="color-name">Page Background</div>
+                        <div class="color-values">
+                            Gradient: #f5f7fa → #e8ecf1
+                        </div>
+                        <div class="color-usage">Main page background gradient</div>
+                    </div>
+                </div>
+
+                <div class="color-card">
+                    <div class="color-swatch" style="background: #FF4444;"></div>
+                    <div class="color-info">
+                        <div class="color-name">Alert Red</div>
+                        <div class="color-values">
+                            #FF4444<br>
+                            RGB(255, 68, 68)
+                        </div>
+                        <div class="color-usage">Attention arrows, errors, alerts</div>
+                    </div>
+                </div>
+
+                <div class="color-card">
+                    <div class="color-swatch" style="background: #d1d8e2;"></div>
+                    <div class="color-info">
+                        <div class="color-name">Disabled Gray</div>
+                        <div class="color-values">
+                            #d1d8e2<br>
+                            RGB(209, 216, 226)
+                        </div>
+                        <div class="color-usage">Disabled buttons, inactive elements</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Typography -->
+        <section id="typography">
+            <h2>Typography</h2>
+            <p>DM Sans is our primary typeface, offering clarity and warmth across all weights.</p>
+            
+            <div class="type-specimen">
+                <div class="type-example">
+                    <div class="type-label">Headings (H1) - DM Sans Bold 700</div>
+                    <div class="type-display" style="font-size: 42px; font-weight: 700; letter-spacing: -0.02em;">
+                        Share Records
+                    </div>
+                </div>
+
+                <div class="type-example">
+                    <div class="type-label">Subheadings (H2) - DM Sans SemiBold 600</div>
+                    <div class="type-display" style="font-size: 24px; font-weight: 600;">
+                        Connect to your medical facilities
+                    </div>
+                </div>
+
+                <div class="type-example">
+                    <div class="type-label">Body Text - DM Sans Regular 400</div>
+                    <div class="type-display" style="font-size: 16px; font-weight: 400; line-height: 1.7;">
+                        Morgan & Morgan has requested access to review your medical records using InstaChart. With your cooperation, Morgan & Morgan will receive your records instantly, so your case can move forward without delay.
+                    </div>
+                </div>
+
+                <div class="type-example">
+                    <div class="type-label">Button Text - DM Sans SemiBold 600</div>
+                    <div class="type-display" style="font-size: 16px; font-weight: 600;">
+                        Share Record
+                    </div>
+                </div>
+
+                <div class="type-example">
+                    <div class="type-label">Labels - DM Sans Medium 500</div>
+                    <div class="type-display" style="font-size: 12px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.5px; color: #8895ab;">
+                        SELECT A FACILITY
+                    </div>
+                </div>
+            </div>
+
+            <h3>Typography Scale</h3>
+            <p>
+            • H1: 32-48px (mobile-desktop), Bold 700, letter-spacing: -0.02em<br>
+            • H2: 20-28px, SemiBold 600<br>
+            • Body: 14-16px, Regular 400, line-height: 1.6-1.7<br>
+            • Small: 12-13px, Regular 400 or Medium 500<br>
+            • Labels: 10-12px, Medium 500, uppercase, letter-spacing: 0.5px
+            </p>
+        </section>
+
+        <!-- Icons -->
+        <section id="icons">
+            <h2>Brand Icons</h2>
+            <p>Our core icon represents the secure transfer of medical records from healthcare to legal teams.</p>
+            
+            <div class="icon-display">
+                <div class="icon-card">
+                    <svg fill="none" viewBox="0 0 120 60" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Medical folder -->
+                        <path d="M10 20 L10 48 C10 49 11 50 12 50 L38 50 C39 50 40 49 40 48 L40 22 C40 21 39 20 38 20 L28 20 L25 15 L15 15 L12 20 L10 20 Z" 
+                              stroke="#1a2b4a" stroke-width="2.5" fill="white"/>
+                        <rect x="14" y="12" width="24" height="3" rx="1" fill="#e8ecf1"/>
+                        <g transform="translate(25, 30)">
+                            <path d="M0 -5 L0 10" stroke="#1a2b4a" stroke-width="1.8" stroke-linecap="round"/>
+                            <path d="M-3 -2 C-3 -2 -1 -3 1 -2 C1 0 -1 1 -3 2 C-3 2 -1 3 1 4 C1 4 -1 5 -3 6" 
+                                  stroke="#1a2b4a" stroke-width="1.3" fill="none"/>
+                            <path d="M3 -2 C3 -2 1 -3 -1 -2 C-1 0 1 1 3 2 C3 2 1 3 -1 4 C-1 4 1 5 3 6" 
+                                  stroke="#1a2b4a" stroke-width="1.3" fill="none"/>
+                            <circle cx="0" cy="-6" r="1.5" fill="#1a2b4a"/>
+                            <path d="M-3 -6 L-1.5 -8 M3 -6 L1.5 -8" stroke="#1a2b4a" stroke-width="1.3" stroke-linecap="round"/>
+                        </g>
+                        
+                        <!-- Arrow -->
+                        <defs>
+                            <linearGradient id="arrow1" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" style="stop-color:#5a94ee;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#6BA4FF;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <path d="M48 35 L72 35 M67 30 L72 35 L67 40" 
+                              stroke="url(#arrow1)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                        
+                        <!-- Legal folder -->
+                        <path d="M80 20 L80 48 C80 49 81 50 82 50 L108 50 C109 50 110 49 110 48 L110 22 C110 21 109 20 108 20 L98 20 L95 15 L85 15 L82 20 L80 20 Z" 
+                              stroke="#1a2b4a" stroke-width="2.5" fill="white"/>
+                        <rect x="84" y="12" width="24" height="3" rx="1" fill="#e8ecf1"/>
+                        <g transform="translate(95, 30)">
+                            <path d="M0 -5 L0 12" stroke="#1a2b4a" stroke-width="1.8" stroke-linecap="round"/>
+                            <path d="M-6 0 L6 0" stroke="#1a2b4a" stroke-width="1.5"/>
+                            <circle cx="-6" cy="0" r="4" stroke="#1a2b4a" stroke-width="1.3" fill="none"/>
+                            <path d="M-9 2 L-3 2" stroke="#1a2b4a" stroke-width="1.3"/>
+                            <circle cx="6" cy="0" r="4" stroke="#1a2b4a" stroke-width="1.3" fill="none"/>
+                            <path d="M3 2 L9 2" stroke="#1a2b4a" stroke-width="1.3"/>
+                            <rect x="-3" y="11" width="6" height="2" fill="#1a2b4a" rx="1"/>
+                        </g>
+                    </svg>
+                    <div class="icon-name">Transfer Icon</div>
+                    <div class="icon-desc">Medical → Legal record transfer</div>
+                </div>
+
+                <div class="icon-card">
+                    <svg fill="none" stroke="#6BA4FF" viewBox="0 0 24 24" style="width: 80px; height: 80px;">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                    </svg>
+                    <div class="icon-name">Security Icon</div>
+                    <div class="icon-desc">Lock/Privacy indicator</div>
+                </div>
+
+                <div class="icon-card">
+                    <svg fill="none" stroke="#6BA4FF" viewBox="0 0 24 24" style="width: 80px; height: 80px;">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                    <div class="icon-name">Success Icon</div>
+                    <div class="icon-desc">Completion checkmark</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- UI Components -->
+        <section id="components">
+            <h2>UI Components</h2>
+            
+            <div class="component-grid">
+                <div class="component-example">
+                    <div class="component-name">Primary Button</div>
+                    <button class="btn-primary">Share Record</button>
+                    <p style="font-size: 13px; color: #8895ab; margin-top: 12px;">
+                        Gradient background (#6BA4FF → #5a94ee)<br>
+                        12px border-radius, 16px padding<br>
+                        Box-shadow with blue tint
+                    </p>
+                </div>
+
+                <div class="component-example">
+                    <div class="component-name">Disabled Button</div>
+                    <button class="btn-secondary">I'm Done!</button>
+                    <p style="font-size: 13px; color: #8895ab; margin-top: 12px;">
+                        Gray background (#d1d8e2)<br>
+                        Cursor: not-allowed<br>
+                        Turns blue when active
+                    </p>
+                </div>
+
+                <div class="component-example">
+                    <div class="component-name">Progress Indicator</div>
+                    <div class="progress-example">
+                        <div class="progress-bar">
+                            <div class="progress-block filled"></div>
+                            <div class="progress-block filled"></div>
+                            <div class="progress-block filled"></div>
+                            <div class="progress-block"></div>
+                            <div class="progress-block"></div>
+                        </div>
+                        <div class="progress-steps">
+                            <span class="step">Start</span>
+                            <span class="step">Agree</span>
+                            <span class="step active">Share</span>
+                            <span class="step">Allow</span>
+                            <span class="step">Complete</span>
+                        </div>
+                    </div>
+                    <p style="font-size: 13px; color: #8895ab; margin-top: 12px;">
+                        5 separate blocks with gaps<br>
+                        Filled: Blue gradient, Empty: #e8ecf1
+                    </p>
+                </div>
+
+                <div class="component-example">
+                    <div class="component-name">Info Card</div>
+                    <div class="card-example">
+                        <div class="card-title">Intermountain Healthcare</div>
+                        <div class="card-text">SALT LAKE CITY - UT - 84111</div>
+                    </div>
+                    <p style="font-size: 13px; color: #8895ab; margin-top: 12px;">
+                        Background: #f8f9fb<br>
+                        Border: 2px solid #6BA4FF<br>
+                        12px border-radius
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Spacing System -->
+        <section id="spacing">
+            <h2>Spacing System</h2>
+            <p>Consistent spacing creates visual harmony and improves usability.</p>
+            
+            <div class="spacing-grid">
+                <div class="spacing-item">
+                    <div class="spacing-box" style="width: 8px; height: 8px;"></div>
+                    <div class="spacing-label">8px</div>
+                    <div class="spacing-desc">Tiny gaps, icon padding</div>
+                </div>
+                <div class="spacing-item">
+                    <div class="spacing-box" style="width: 12px; height: 12px;"></div>
+                    <div class="spacing-label">12px</div>
+                    <div class="spacing-desc">Small gaps, element spacing</div>
+                </div>
+                <div class="spacing-item">
+                    <div class="spacing-box" style="width: 16px; height: 16px;"></div>
+                    <div class="spacing-label">16px</div>
+                    <div class="spacing-desc">Standard element spacing</div>
+                </div>
+                <div class="spacing-item">
+                    <div class="spacing-box" style="width: 24px; height: 24px;"></div>
+                    <div class="spacing-label">24px</div>
+                    <div class="spacing-desc">Section spacing, card padding</div>
+                </div>
+                <div class="spacing-item">
+                    <div class="spacing-box" style="width: 32px; height: 32px;"></div>
+                    <div class="spacing-label">32px</div>
+                    <div class="spacing-desc">Large section spacing</div>
+                </div>
+                <div class="spacing-item">
+                    <div class="spacing-box" style="width: 48px; height: 48px;"></div>
+                    <div class="spacing-label">48px</div>
+                    <div class="spacing-desc">Major section breaks</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Border Radius -->
+        <section id="borders">
+            <h2>Border Radius & Shadows</h2>
+            
+            <h3>Border Radius System</h3>
+            <p>
+            • Small elements (badges, pills): 4-6px<br>
+            • Buttons, inputs: 8-12px<br>
+            • Cards, containers: 12-16px<br>
+            • Large containers: 16-20px
+            </p>
+
+            <h3>Shadow System</h3>
+            <p>
+            • Subtle: <code>0 2px 8px rgba(0, 0, 0, 0.08)</code><br>
+            • Card: <code>0 4px 20px rgba(0, 0, 0, 0.06)</code><br>
+            • Button: <code>0 4px 16px rgba(107, 164, 255, 0.3)</code><br>
+            • Elevated: <code>0 8px 40px rgba(0, 0, 0, 0.08)</code>
+            </p>
+        </section>
+
+        <!-- Voice & Tone -->
+        <section id="voice">
+            <h2>Voice & Tone</h2>
+            
+            <h3>Brand Voice</h3>
+            <p>InstaChart communicates with clarity, empathy, and professionalism:</p>
+            <p>
+            <strong>Clear:</strong> Use simple, jargon-free language<br>
+            <strong>Empathetic:</strong> Acknowledge the user's situation and needs<br>
+            <strong>Professional:</strong> Maintain trust through accuracy and reliability<br>
+            <strong>Empowering:</strong> Put users in control of their data
+            </p>
+
+            <h3>Writing Guidelines</h3>
+            <p>
+            ✓ "Share your medical records securely"<br>
+            ✗ "Upload your PHI to our HIPAA-compliant servers"<br><br>
+            ✓ "Your legal team will receive your records instantly"<br>
+            ✗ "Records will be transmitted to the requesting party"<br><br>
+            ✓ "You're in control"<br>
+            ✗ "User-controlled data access permissions"
+            </p>
+        </section>
+
+        <!-- Usage Guidelines -->
+        <section id="guidelines">
+            <h2>Design Principles</h2>
+            
+            <h3>1. Trust Through Transparency</h3>
+            <p>Always explain what's happening with user data. Use clear progress indicators and status messages.</p>
+
+            <h3>2. Simplicity First</h3>
+            <p>Minimize cognitive load. One primary action per screen. Remove unnecessary elements.</p>
+
+            <h3>3. Mobile-First Responsive</h3>
+            <p>Design for mobile first, then enhance for larger screens. Touch targets minimum 44×44px.</p>
+
+            <h3>4. Accessibility</h3>
+            <p>
+            • Minimum contrast ratio: 4.5:1 for normal text<br>
+            • All interactive elements keyboard accessible<br>
+            • Descriptive link text and button labels<br>
+            • Form labels always visible
+            </p>
+
+            <h3>5. Consistent Interactions</h3>
+            <p>Use the same patterns throughout: hover states, transitions, animations, and feedback.</p>
+        </section>
+
+        <!-- Footer -->
+        <footer style="margin-top: 80px; padding-top: 40px; border-top: 2px solid #e8ecf1; text-align: center;">
+            <div class="brand-logo" style="font-size: 48px;">INSTA<span class="blue">CHART</span></div>
+            <p style="color: #8895ab; margin-top: 16px;">
+                Brand Guide v1.0 | Last Updated: February 2026<br>
+                For questions, contact: brand@insta-chart.ai
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
